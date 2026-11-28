@@ -1,0 +1,6 @@
+/build/
+/resource-audit/
+/bar-descriptor.generated.xml
+/assets/.assets.index
+*.bar
+__pycache__/

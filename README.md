@@ -1,13 +1,19 @@
 # 大藏經 · 竖排刻本閱讀 / Vertical Woodblock Tripitaka Reader
 
-一款把 **CBETA 电子佛典**以**古籍竖排刻本**风格呈现的阅读器 —— Android App + Web，**完全离线**。
+一款把 **CBETA 电子佛典**以**古籍竖排刻本**风格呈现的阅读器 —— Android App、Web 和 BlackBerry 10，**完全离线**。
 
 A reader that renders the **CBETA Buddhist canon** in the style of a **vertical
-woodblock print**, as an Android app and a web page, **fully offline**.
+woodblock print**, for Android, the Web, and BlackBerry 10, **fully offline**.
 
 在线体验 / Live demo: <https://hk2.guyii.net/cbeta/>
 
 ---
+
+## BlackBerry 10 · Passport
+
+[原生 Cascades 客户端](clients/bb10-native/README.md) · [BB10 v0.1.0.7 源码发布](https://github.com/guyiicn/tripitaka/releases/tag/bb10-v0.1.0.7)
+
+首页提供最近 10 部经的阅读记录和续读；保留右至左竖排、句读、双行夹注。经藏库单独放在 microSD 卡上，详见客户端构建与安装说明。
 
 ## 截图 / Screenshots
 
